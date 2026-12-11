@@ -6,7 +6,7 @@ Before data, I spent 10 years as a math teacher and math department head, where 
 
 ## 🔭 Currently
 
-- 🏈 Competing in the **NFL Big Data Bowl 2027**: do defensive linemen who show a more explosive first step at the Combine get off the ball faster and pressure the quarterback more in NFL games?
+- 🏈 Competing in the NFL Big Data Bowl 2027, using NFL Scouting Combine tracking data to predict pro performance
 - 🗄️ Strengthening my **SQL**: CTEs, subqueries, and window functions
 
 ## 📌 Featured Projects
