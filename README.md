@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Alexandra (Lexi) Melville 👋
 
-<!--
-**leximelvi/leximelvi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data analyst in New York City, focused on audience and fan analytics.** I like taking messy data, cleaning it, finding the trends, and explaining what they mean to people who don't live in spreadsheets.
 
-Here are some ideas to get you started:
+Before data, I spent 10 years as a math teacher and math department head, where I analyzed standardized test results to decide where students needed support. As a Data Analyst Intern, I analyzed athlete social video campaigns across Instagram, TikTok, and YouTube, including an NFL × American Eagle campaign.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Currently
+
+- 🏈 Competing in the **NFL Big Data Bowl 2027**: do defensive linemen who show a more explosive first step at the Combine get off the ball faster and pressure the quarterback more in NFL games?
+- 🗄️ Strengthening my **SQL**: CTEs, subqueries, and window functions
+
+## 📌 Featured Projects
+
+| Project | What It Shows | Tools |
+|---|---|---|
+| ⚽ [**Soccer Injury Tracker**](https://github.com/leximelvi/Soccer-Injury-Tracker-App) · [Live App](https://soccer-injury-tracker.streamlit.app/) | Five seasons of Premier League injuries: how long players are out, whether they return to form, and how much their team misses them | Python, SQLite, Streamlit, Plotly |
+| 📱 [**Athlete Social Campaign Analytics**](https://github.com/leximelvi/Social-Campaign-Analytics) | Recreation of my internship analysis of paid athlete videos across Instagram, TikTok, and YouTube (synthetic data) | Python, pandas, Excel |
+| 🩹 [**Premier League Injury Analysis**](https://github.com/leximelvi/Injury-Analysis-Project) | Which factors predict whether a player returns to form after injury | Python, Tableau |
+| 🚗 [**Car Sales Dashboard**](https://github.com/leximelvi/Car-Sales-Shiny-App) · [Live App](https://leximelvi.shinyapps.io/Car_Sales/) | Interactive dashboard of who is buying which cars | R Shiny |
+| 📈 [**Stock Price Forecasting**](https://github.com/leximelvi/Stock_Market) | Can ARIMA or an LSTM beat "tomorrow = today"? | Python, ARIMA, PyTorch |
+
+## 🧰 Tools
+
+**Analysis:** Python (pandas, NumPy, Jupyter) · SQL (MySQL, SQLite) · Excel
+**Visualization:** Tableau · Power BI · Plotly · Streamlit · Matplotlib
+**Also:** R / Shiny · Git & GitHub
+
+## 📫 Connect
+
+[LinkedIn](https://www.linkedin.com/in/alexandra-melville/)
