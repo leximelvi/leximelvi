@@ -11,12 +11,15 @@ Before data, I spent 10 years as a math teacher and math department head, where 
 
 ## 📌 Featured Projects
 
+More about me and full project write-ups on my website: **[leximelvi.github.io](https://leximelvi.github.io)**
+
 | Project | What It Shows | Tools |
 |---|---|---|
 | ⚽ [**Soccer Injury Tracker**](https://github.com/leximelvi/Soccer-Injury-Tracker-App) · [Live App](https://soccer-injury-tracker.streamlit.app/) | Five seasons of Premier League injuries: how long players are out, whether they return to form, and how much their team misses them | Python, SQLite, Streamlit, Plotly |
-| 📱 [**Athlete Social Campaign Analytics**](https://github.com/leximelvi/Social-Campaign-Analytics) | Recreation of my internship analysis of paid athlete videos across Instagram, TikTok, and YouTube (synthetic data) | Python, pandas, Excel |
-| 🩹 [**Premier League Injury Analysis**](https://github.com/leximelvi/Injury-Analysis-Project) | Which factors predict whether a player returns to form after injury | Python, Tableau |
-| 🚗 [**Car Sales Dashboard**](https://github.com/leximelvi/Car-Sales-Shiny-App) · [Live App](https://leximelvi.shinyapps.io/Car_Sales/) | Interactive dashboard of who is buying which cars | R Shiny |
+| 📱 [**Athlete Social Campaign Analytics**](https://github.com/leximelvi/Social-Campaign-Analytics) · [Write-Up](https://leximelvi.github.io/blog/social-media-campaign.html) | Recreation of my internship analysis of paid athlete videos across Instagram, TikTok, and YouTube (synthetic data) | Python, pandas, Excel |
+| 🩹 [**Premier League Injury Analysis**](https://github.com/leximelvi/Injury-Analysis-Project) · [Write-Up](https://leximelvi.github.io/blog/soccer-injury-analysis.html) | Which factors predict whether a player returns to form after injury | Python, Tableau |
+| 🚗 [**Car Sales Dashboard**](https://github.com/leximelvi/Car-Sales-Shiny-App) · [Live App](https://leximelvi.shinyapps.io/Car_Sales/) · [Write-Up](https://leximelvi.github.io/blog/car-sales-shiny-app.html) | Interactive dashboard of who is buying which cars | R Shiny |
+| 🏠 **Ames Housing Price Models** · [Write-Up](https://leximelvi.github.io/blog/ames-housing-ml.html) | The smallest linear model that still explains home prices, compared against seven ML models | Python, scikit-learn |
 | 📈 [**Stock Price Forecasting**](https://github.com/leximelvi/Stock_Market) | Can ARIMA or an LSTM beat "tomorrow = today"? | Python, ARIMA, PyTorch |
 
 ## 🧰 Tools
@@ -27,4 +30,4 @@ Before data, I spent 10 years as a math teacher and math department head, where 
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/alexandra-melville/)
+[Website](https://leximelvi.github.io) · [Blog](https://leximelvi.github.io/blog/) · [LinkedIn](https://www.linkedin.com/in/alexandra-melville/)
