@@ -2,7 +2,7 @@
 
 **Data analyst in New York City, focused on audience and fan analytics.** I like taking messy data, cleaning it, finding the trends, and explaining what they mean to people who don't live in spreadsheets.
 
-Before data, I spent 10 years as a math teacher and math department head, where I analyzed standardized test results to decide where students needed support. As a Data Analyst Intern, I analyzed athlete social video campaigns across Instagram, TikTok, and YouTube, including an NFL × American Eagle campaign.
+Before data, I spent 10 years as a math teacher and math department head, where I analyzed standardized test results to decide where students needed support. As a Data Analyst Intern, I analyzed athlete social video campaigns across Instagram, TikTok, and YouTube, including a campaign pairing rising NFL prospects with a major apparel brand.
 
 ## 🔭 Currently
 
